@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дмитрий Фёдоров — начинающий дизайнер</title>
+  <meta name="description" content="Портфолио начинающего дизайнера Дмитрия Фёдорова: концепт автомобиля Lada Dasha, галерея работ и контакты.">
+  <meta name="theme-color" content="#17121a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#about">К содержимому</a>
+
+  <header class="top" id="top">
+    <a class="brand" href="#home" aria-label="Дмитрий Фёдоров — на главную">
+      <svg class="logo" viewBox="0 0 64 64" role="img" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="currentColor"/>
+        <path d="M14 44 L14 20 L30 20 Q40 20 40 32 Q40 44 30 44 Z M22 27 L22 37 L29 37 Q33 37 33 32 Q33 27 29 27 Z" fill="#17121a" fill-rule="evenodd"/>
+        <path d="M44 20 L52 20 L52 44 L44 44 Z" fill="#c9a24b"/>
+      </svg>
+      <span>Дмитрий Фёдоров</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="Основное меню">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <picture>
+        <img src="images/concept-neva.jpg" alt="Концепт летающего автомобиля Lada Dasha над Невой в Санкт-Петербурге" width="1280" height="720" fetchpriority="high">
+      </picture>
+      <div class="hero-text">
+        <p class="kicker">Портфолио начинающего дизайнера</p>
+        <h1>Дмитрий<br>Фёдоров</h1>
+        <p class="lead">Рисую автомобили, которых ещё нет, и помещаю их в город, который уже есть.</p>
+        <a class="btn" href="#portfolio">Смотреть работы</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <figure class="portrait">
+          <picture>
+            <source srcset="images/portrait-event-800.webp" type="image/webp">
+            <img src="images/portrait-event.jpg" alt="Дмитрий Фёдоров в тёмно-синем костюме на красной дорожке" width="800" height="1200" loading="lazy">
+          </picture>
+        </figure>
+        <div class="about-text">
+          <h2>Обо мне</h2>
+          <p>Меня зовут Дмитрий, я начинающий дизайнер. Больше всего меня увлекает дизайн транспорта: форма кузова, свет фар, то, как машина выглядит рядом с архитектурой.</p>
+          <p>Моя работа в портфолио — концепт автомобиля Lada Dasha. Я представил, как могла бы выглядеть будущая модель отечественного бренда: обтекаемый корпус, световая подпись фар и парящая над землёй платформа. Для подачи я выбрал Санкт-Петербург — Неву, мосты и золотые купола.</p>
+          <p>Сейчас я учусь, пробую разные инструменты и собираю первые проекты. Мне важно, чтобы идея читалась с первого взгляда, а картинка рассказывала историю.</p>
+          <ul class="facts">
+            <li>Направление: дизайн транспорта и визуальные концепции</li>
+            <li>Фокус: форма, свет, окружение</li>
+            <li>Статус: открыт к учебным и первым коммерческим проектам</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <div class="wrap">
+        <h2>Портфолио</h2>
+        <div class="project">
+          <h3>Lada Dasha — концепт автомобиля</h3>
+          <p>Идея: автомобиль будущего, который не прячется от города, а вписывается в него. Серебристый корпус отражает небо над Невой, тёмно-красная версия — закатные облака над Исаакиевской площадью. Обе сцены собраны вокруг одного образа, чтобы показать машину в разном свете и настроении.</p>
+        </div>
+
+        <h3 class="gal-title">Галерея</h3>
+        <div class="gallery">
+          <figure class="g wide">
+            <picture>
+              <source srcset="images/concept-neva-800.webp" type="image/webp">
+              <img src="images/concept-neva.jpg" alt="Серебристый концепт Lada Dasha летит над Невой" width="1280" height="720" loading="lazy">
+            </picture>
+            <figcaption>Lada Dasha над Невой, серебристая версия</figcaption>
+          </figure>
+          <figure class="g wide">
+            <picture>
+              <source srcset="images/concept-parking-800.webp" type="image/webp">
+              <img src="images/concept-parking.jpg" alt="Красный концепт Lada Dasha парит над парковкой на закате" width="1280" height="720" loading="lazy">
+            </picture>
+            <figcaption>Тёмно-красная версия на закате</figcaption>
+          </figure>
+          <figure class="g tall">
+            <picture>
+              <source srcset="images/portrait-car-800.webp" type="image/webp">
+              <img src="images/portrait-car.jpg" alt="Дмитрий в кожаной куртке на заднем сиденье автомобиля" width="1200" height="1667" loading="lazy">
+            </picture>
+            <figcaption>В дороге за идеями</figcaption>
+          </figure>
+          <figure class="g tall">
+            <picture>
+              <source srcset="images/portrait-event-800.webp" type="image/webp">
+              <img src="images/portrait-event.jpg" alt="Дмитрий на красной дорожке под аплодисменты гостей" width="800" height="1200" loading="lazy">
+            </picture>
+            <figcaption>Выход на сцену, 2026</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Контакты</h2>
+          <p>Напишите, если хотите обсудить проект, задать вопрос или просто сказать, что думаете о работах.</p>
+          <p class="direct">
+            <a href="tel:+79991234567">+7 999 123-45-67</a><br>
+            <a href="mailto:fedorovdm08@mail.ru">fedorovdm08@mail.ru</a>
+          </p>
+        </div>
+        <form id="form" novalidate>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="err" id="err-name" role="alert"></p>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="text" inputmode="email" autocomplete="email" required>
+          <p class="err" id="err-email" role="alert"></p>
+
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="err" id="err-message" role="alert"></p>
+
+          <button class="btn" type="submit">Отправить сообщение</button>
+          <p class="status" id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <p>© 2026 Дмитрий Фёдоров. Сайт создан в 2026 году.</p>
+      <p class="foot-links">
+        <a href="tel:+79991234567">+7 999 123-45-67</a>
+        <a href="mailto:fedorovdm08@mail.ru">fedorovdm08@mail.ru</a>
+      </p>
+      <p class="social">
+        <a href="https://t.me/Dmitrixxxiks" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.5 3.5 2.7 10.7c-1 .4-1 1.2-.2 1.4l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.5-1.8-1.3-1.4ZM8.6 13.2l9.8-6.2c.5-.3.9-.1.5.2l-8.1 7.3-.3 3.5Z"/></svg>
+        </a>
+        <a href="https://vk.ru/id579849223" target="_blank" rel="noopener" aria-label="ВКонтакте">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.8 18c-6.1 0-9.6-4.2-9.8-11.2h3.1c.1 5.1 2.4 7.3 4.2 7.7V6.8h2.9v4.4c1.8-.2 3.6-2.2 4.2-4.4h2.9c-.5 2.8-2.5 4.8-3.9 5.6 1.4.7 3.7 2.4 4.5 5.6h-3.2c-.7-2.100-2.300-3.700-4.500-3.900V18Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/dmitrixxirtimd?bqrl=MTZzaWxvMHdmNjZmag==" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.5 2h9A5.500 5.500 0 0 1 22 7.500v9a5.500 5.500 0 0 1-5.500 5.500h-9A5.500 5.500 0 0 1 2 16.500v-9A5.500 5.500 0 0 1 7.500 2Zm0 2A3.500 3.500 0 0 0 4 7.500v9A3.500 3.500 0 0 0 7.500 20h9a3.500 3.500 0 0 0 3.500-3.500v-9A3.500 3.500 0 0 0 16.500 4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.300-3.800a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400Z"/></svg>
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
